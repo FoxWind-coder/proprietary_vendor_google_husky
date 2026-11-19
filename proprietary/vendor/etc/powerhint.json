@@ -1026,7 +1026,8 @@
             "Path": "/sys/kernel/powersense/camera_bypass",
             "Values": [
                 "0",
-                "1"
+                "1",
+                "2"
             ],
             "DefaultIndex": 0,
             "ResetOnInit": true
@@ -1036,7 +1037,8 @@
             "Path": "/sys/kernel/powersense/fp_bypass",
             "Values": [
                 "0",
-                "1"
+                "1",
+                "2"
             ],
             "DefaultIndex": 0,
             "ResetOnInit": true
@@ -3756,7 +3758,7 @@
             "PowerHint": "CAMERA_BACKEND_BOOST",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_CAPTURE_CPU_THROTTLE",
@@ -3792,13 +3794,13 @@
             "PowerHint": "CAMERA_MULTICAM_BOOST",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_PROJECT11",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_SHOT",
@@ -3810,31 +3812,31 @@
             "PowerHint": "CAMERA_STREAMING_EXTREME",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_STREAMING_HIGH",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_STREAMING_LOW",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_STREAMING_STANDARD",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_STREAMING_VIDEO_CALL",
             "Node": "PSCamBypass",
             "Duration": 1000,
-            "Value": "1"
+            "Value": "2"
         },
         {
             "PowerHint": "CAMERA_ZOOMING_BOOST",

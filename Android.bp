@@ -377,8 +377,10 @@ android_app_import {
     product_specific: true,
 }
 
+// EvolutionX/GMS ships its own DeviceIntelligenceNetworkPrebuiltAstrea (vendor/gms).
+// Drop the blob copy to avoid duplicate module definition.
 android_app_import {
-    name: "DeviceIntelligenceNetworkPrebuiltAstrea",
+    name: "DeviceIntelligenceNetworkPrebuiltAstrea_husky_blob",
     owner: "google",
     apk: "proprietary/product/priv-app/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk",
     preprocessed: true,
